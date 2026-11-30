@@ -157,7 +157,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [CSV Data Summarizer](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By [@coffeefuelbump](https://github.com/coffeefuelbump)*
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [root-cause-tracing](https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing) - Use when errors occur deep in execution and you need to trace back to find the original trigger.
-- [edgrapi-full](https://github.com/paperandbeyond23-gif/edgrapi-skills/tree/main/skills/edgrapi-full) - Queries US government and SEC data as JSON (SAM.gov contracts, USAspending, Grants.gov, House STOCK Act trades, lobbying filings, SEC EDGAR insider trades, 13F and financials) through the hosted Edgrapi API and MCP server. *By [@paperandbeyond23-gif](https://github.com/paperandbeyond23-gif)*
+- [edgrapi-full](https://github.com/paperandbeyond23-gif/edgrapi-skills/tree/main/skills/edgrapi-full) - Queries US government and SEC data as JSON (SAM.gov contract opportunities, USAspending awards, Grants.gov funding, House STOCK Act trades, and SEC EDGAR fundamentals, ratios, company profiles and filings) through the Edgrapi API. *By [@paperandbeyond23-gif](https://github.com/paperandbeyond23-gif)*
 
 ### Business & Marketing
 
