@@ -182,6 +182,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [Image Enhancer](./image-enhancer/) - Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation.
 - [Slack GIF Creator](./slack-gif-creator/) - Creates animated GIFs optimized for Slack with validators for size constraints and composable animation primitives.
+- [starveil-comic-skill](https://github.com/gdfsdjj145/starveil-comic-skill) - 6 MIT comic & visual storytelling skills (5 offline: script-to-panels, git-changelog 4-panel comics, 0..1 bubble QA repair, 6-language translation, game cutscenes + optional zero-MCP CLI). *By [@gdfsdjj145](https://github.com/gdfsdjj145)*
 - [Theme Factory](./theme-factory/) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [Video Downloader](./video-downloader/) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
