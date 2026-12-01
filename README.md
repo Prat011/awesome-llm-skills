@@ -117,6 +117,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
+- [OursMeme Agent Skills](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills) - Non-custodial BNB Chain testnet perpetual futures DEX and meme launchpad skills with 48-tool Streamable HTTP MCP and 50-tool Binance Agentic Wallet endpoints for BTC, ETH, and 24/7 Gold markets in 0-fee or low-fee mode.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
 
 ### Document Processing
