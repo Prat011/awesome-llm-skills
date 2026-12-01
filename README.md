@@ -113,6 +113,8 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+
+- [AI Video Pricing](./ai-video-pricing/) - Queries live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets across 53 platforms via AIVideoWatch remote MCP and REST API.
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
