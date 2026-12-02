@@ -202,6 +202,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Security & Systems
 
+- [aiapipk-check](https://github.com/yiios/llm-api-purity-check/tree/main/skills/aiapipk-check) - Local, zero-dependency LLM API proxy security audit skill for Claude Code, Codex, and Cursor that detects hidden prompt injection, instruction/tools tampering, broken Prompt Caching, forged Thinking signatures, and 38-model substitution without uploading API keys.
 - [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - Digital forensics analysis and investigation techniques.
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
