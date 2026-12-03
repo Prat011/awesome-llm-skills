@@ -178,6 +178,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Creative & Media
 
+- [Anti-Slop Design System](https://github.com/buckrosen/antislop-kit) - Portable Agent Skill (`SKILL.md`) and 8 free MIT 9-section `DESIGN.md` + Tailwind v3/v4 OKLCH presets that eliminate generic `Inter`/purple-gradient AI styling across Claude Code, Cursor, Codex, and Gemini CLI. *By [@buckrosen](https://github.com/buckrosen)*
 - [Canvas Design](./canvas-design/) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [Image Enhancer](./image-enhancer/) - Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation.
