@@ -179,6 +179,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 ### Creative & Media
 
 - [Canvas Design](./canvas-design/) - Creates beautiful visual art in PNG and PDF documents using design philosophy and aesthetic principles for posters, designs, and static pieces.
+- [character-turnaround-skill](https://github.com/gdfsdjj145/character-turnaround-skill) - 3 MIT character turnaround & AI video identity-lock skills (2 offline: orthographic 3-view/4-view sheet prompting + Kling/Seedance/H3/Vidu/Grok multi-view locking) plus Streamable HTTP MCP for 112 ready 19-image packs (8 free no-key). *By [@gdfsdjj145](https://github.com/gdfsdjj145)*
 - [imagen](https://github.com/sanjay3290/ai-skills/tree/main/skills/imagen) - Generate images using Google Gemini's image generation API for UI mockups, icons, illustrations, and visual assets. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [Image Enhancer](./image-enhancer/) - Improves image and screenshot quality by enhancing resolution, sharpness, and clarity for professional presentations and documentation.
 - [Slack GIF Creator](./slack-gif-creator/) - Creates animated GIFs optimized for Slack with validators for size constraints and composable animation primitives.
