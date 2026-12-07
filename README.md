@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Pure-Rust CLI, 7 reusable Agent Skills (`atlas`, `baton`, `guard`, `probe`, `recall`, `sieve`, `splice`), Claude/Codex plugins, and 37-tool Official MCP server (`io.github.xgbtxy/ap`) for 10-language Tree-sitter AST symbol editing, cross-contract security auditing, FTS5 log compression, and headless Chrome CDP probing.
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
