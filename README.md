@@ -126,6 +126,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [pptx](https://github.com/anthropics/skills/tree/main/document-skills/pptx) - Read, generate, and adjust slides, layouts, templates.
 - [xlsx](https://github.com/anthropics/skills/tree/main/document-skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [Markdown to EPUB Converter](https://github.com/smerchek/claude-epub-skill) - Converts markdown documents and chat summaries into professional EPUB ebook files. *By [@smerchek](https://github.com/smerchek)*
+- [dumbdoc](https://github.com/suaikun/dumbdoc) - Makes AI write deliberately plain, concise, black-and-white Word (`.docx`) reports — stripping corporate blue headers, colored badges, zebra rows, and AI prose clichés, with a CLI OOXML auditor and one-click `--strip` cleaner. *By [@suaikun](https://github.com/suaikun)*
 
 ### Development & Code Tools
 
