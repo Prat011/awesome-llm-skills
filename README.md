@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [StructMint B2B & Media Automation MCP Skill](https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/tree/main/skills/structmint-automation) - Automates scanned PDF/receipt RapidOCR, deterministic multi-page PDF table diffs, Whisper podcast transcription, R2/S3 bulk WebP media, Google Sheets sync, dataset deduplication, and bulk PageSpeed CWV audits via a zero-auth-discovery Streamable HTTP MCP endpoint (`https://structmint-mcp.denkiz-aurora-web.workers.dev/mcp`) or zero-dep `npx`.
 
 ### Document Processing
 
