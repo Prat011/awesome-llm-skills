@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [Explainer Video](https://github.com/kaomei/explainer-video) - 100 deterministic pure-code Three.js, WebGL, and Canvas video templates ($0 image/video API cost) with a built-in zero-dependency local MCP server, interactive Studio UI, automated 16:9 & 9:16 overlap QA, and 1-command `npx` GitHub repo 3D launch film generator. *By [@kaomei](https://github.com/kaomei)*
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
