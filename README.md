@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** - Standalone Rust web search, stealth page fetch, and HTML-to-Markdown skill paired with a 930-character MCP server (`npx -y @priaansh-gupta/beast-search mcp`).
 
 ### Document Processing
 
