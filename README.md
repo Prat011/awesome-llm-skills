@@ -121,6 +121,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Document Processing
 
+- [eu-einvoicing-en16931-compliance](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance) - Validate, parse, generate, and convert EU/FR 2026 EN 16931 e-invoices (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0), run live INSEE/VIES/OpenPeppol checks, and process ISO 20022 SEPA pain.001/pain.008/camt.053 XML via Remote MCP.
 - [docx](https://github.com/anthropics/skills/tree/main/document-skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.
 - [pdf](https://github.com/anthropics/skills/tree/main/document-skills/pdf) - Extract text, tables, metadata, merge & annotate PDFs.
 - [pptx](https://github.com/anthropics/skills/tree/main/document-skills/pptx) - Read, generate, and adjust slides, layouts, templates.
