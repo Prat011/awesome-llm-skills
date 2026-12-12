@@ -212,6 +212,8 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 - [dev-gtm-claude-skills](https://github.com/Infrasity-Labs/dev-gtm-claude-skills) - Open-source, cross-platform agent skills for Claude Code and agentskills.io-compatible platforms. These skills are for SEO, GEO (Generative Engine Optimization), AI discoverability, and developer marketing.
 By [Infrasity-Labs](https://github.com/Infrasity-Labs)
+- [MCPMails Physical Mail Skill](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Send real physical USPS mail (4x6/6x9 photo postcards, First-Class letters, Certified Mail with Electronic Return Receipt, checks, EDDM street drops) over Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe or HTTP x402 Base USDC.
+
 
 ## Platforms
 
