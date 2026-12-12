@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [DomainSense](https://github.com/FlicLabs/domainsense-mcp) - Zero-auth live IANA RDAP and Cloudflare DNS-over-HTTPS domain lookups, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, and Verisign DNIB market pulse via Streamable HTTP MCP and Agent Skill.
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
