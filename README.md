@@ -199,6 +199,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [git-pushing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing) - Automate git operations and repository interactions.
 - [review-implementing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing) - Evaluate code implementation plans and align with specs.
 - [test-fixing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing) - Detect failing tests and propose patches or fixes.
+- [COMS](https://github.com/eltonaguiar/coms-skill) - MQTT-based inter-agent messaging for AI agents: wake peers on other machines, check rosters, and hand work via a lightweight bus (PowerShell + bash clients). *By [@eltonaguiar](https://github.com/eltonaguiar)*
 
 ### Security & Systems
 
