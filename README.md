@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [MyLastWill](https://github.com/FlicLabs/mylastwill-mcp) - Free 501(c)(3) nonprofit Agent Skill and zero-auth Streamable HTTP MCP server (15 tools) for U.S. will & codicil drafting, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate audits, and IRA charitable tax-alpha modeling.
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
