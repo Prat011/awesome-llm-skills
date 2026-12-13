@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [Holosol SuperRPC & FTL Composer](https://github.com/staccDOTsol/holosol-adapters) - Zero-API-key multi-chain Solana and 13-EVM JSON-RPC (`https://holosol.xyz/mcp`, Official MCP Registry `xyz.holosol/superrpc`) and 78-endpoint Solana DeFi composer (`https://ftl.holosol.xyz/mcp`, `xyz.holosol/ftl-composer`) with autonomous x402 USDC micropayments and multi-framework agent adapters.
 
 ### Document Processing
 
