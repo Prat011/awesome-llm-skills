@@ -202,6 +202,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Security & Systems
 
+- [agent-rules-audit](https://github.com/webinstudio-plugins/webin-agent-rules-guard/tree/main/skills/agent-rules-audit) - Audit `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, and `SKILL.md` files for invisible Unicode Tag-Block (`U+E0000`) / BiDi backdoors, prompt injection, data exfiltration sinks, hardcoded secrets, and token budget bloat (zero-dependency MIT CLI & SARIF CI gate).
 - [computer-forensics](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/computer-forensics) - Digital forensics analysis and investigation techniques.
 - [file-deletion](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/file-deletion) - Secure file deletion and data sanitization methods.
 - [metadata-extraction](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/computer-forensics-skills/skills/metadata-extraction) - Extract and analyze file metadata for forensic purposes.
