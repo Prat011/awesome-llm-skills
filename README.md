@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - 5 clinical & nutrition `SKILL.md` skills (medical Q&A, blood-test/lab interpretation, WHO Asia-Pacific nutrition & GLP-1 planning, maternal/sleep wellness, 8-language SEA navigation) backed by a zero-auth Remote Streamable HTTP MCP server (`https://healthvietnam.com/mcp`).
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
