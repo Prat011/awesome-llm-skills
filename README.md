@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single Rust binary MCP server with native Claude Code (`.claude-plugin/`), Cursor (`.cursor-plugin/`), and Gemini CLI manifests for local desktop control and real signed-in Chrome automation over Streamable HTTP (~8 MB idle RAM, MIT).
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
