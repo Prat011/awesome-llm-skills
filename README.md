@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [website-traffic-lookup](https://github.com/vaneform/vaneform-mcp/tree/main/skills/website-traffic-lookup) - Check estimated monthly website visits, traffic sources, top countries, RDAP registry dates, and domain comparisons via the Vaneform hosted MCP (`https://vaneform.com/mcp`) or CLI (`npx skills add vaneform/vaneform-mcp --skill website-traffic-lookup`). *By [@vaneform](https://github.com/vaneform)*
 
 ### Document Processing
 
