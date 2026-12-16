@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [TestMu Embody](https://github.com/LambdaTest/embody/tree/main/.agents/skills) - Two skills (`embody`, `embody-browser`) for the hosted TestMu Embody MCP server: lease a real iPhone, real Android phone, Android emulator, iOS Simulator, Mac or Linux desktop, or a cloud Chrome over CDP, drive it, then release it. `npx @testmuai/embody` adds the server and skills to Claude Code, Codex CLI, Gemini CLI, Cursor and VS Code. Paid per minute, with a free plan. *By [@LambdaTest](https://github.com/LambdaTest)*
 
 ### Document Processing
 
