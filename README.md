@@ -197,6 +197,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 ### Collaboration & Project Management
 
 - [git-pushing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/git-pushing) - Automate git operations and repository interactions.
+- [KYB](https://github.com/alex09x/kyb/tree/main/skills/kyb) - Lets coding agents look up a project decision or pick up an open task from a previous session. Requires the KYB CLI and server. *By [@alex09x](https://github.com/alex09x)*
 - [review-implementing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/review-implementing) - Evaluate code implementation plans and align with specs.
 - [test-fixing](https://github.com/mhattingpete/claude-skills-marketplace/tree/main/engineering-workflow-plugin/skills/test-fixing) - Detect failing tests and propose patches or fixes.
 
