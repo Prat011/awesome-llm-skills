@@ -151,6 +151,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - Creates isolated git worktrees with smart directory selection and safety verification.
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
 - [CCHub](https://github.com/Moresl/cchub) - A desktop control panel for the Claude Code / Codex / Gemini CLI ecosystem. Manage MCP servers, config profiles, agent skills, CLAUDE.md, hooks, and workflow templates from a single Tauri app (Windows / macOS / Linux).
+- [super-rsi](https://github.com/GoatGit/super-rsi) - Bounded, verification-gated Recursive Self-Improvement (RSI) loop for codebase self-healing and performance optimization. Runs in isolated git worktrees with SHA-256 frozen evaluation harnesses, Bootstrap 95% CI, adversarial cutting planes, and hard rollback (zero dependencies, Python 3.9+, MIT). *By [@GoatGit](https://github.com/GoatGit)*
 
 ### Data & Analysis
 
