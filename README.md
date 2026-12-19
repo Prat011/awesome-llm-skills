@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [Diting](https://github.com/yinnho/diting) - Single-binary Rust + V8 headless web and information engine for AI agents (zero Chromium, zero Docker, zero Node.js) with citation Markdown, RAG chunks, 21-engine meta-search, Playwright CDP, native WebMCP, Firecrawl v1/v2 API, and a built-in 15-tool MCP stdio server (`diting mcp`). *By [@yinnho](https://github.com/yinnho)*
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
