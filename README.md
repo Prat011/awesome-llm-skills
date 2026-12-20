@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [AQX Cross-Border Shipping & Customs](https://github.com/AQXLOGISTICS/aqx-agent-skills) - Calculates US-to-23-country air freight consolidation rates, HS-code import duties/VAT, US store international checkout policies, and 17TRACK waybill status via a zero-auth remote MCP server and OpenAPI tools. *By [@AQXLOGISTICS](https://github.com/AQXLOGISTICS)*
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
