@@ -118,6 +118,8 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [Aturio Legal Readers](https://github.com/Aturio/aturio-readers) - 15 legal research Agent Skills and remote MCP servers for Singapore (`laws.sg`), Malaysia (`mylaw.my`), Brunei (`bruneilaws.com`), and Sri Lanka (`srilaws.com`) legislation and judgments with official source citations.
+- [Pasal.id](https://github.com/Aturio/pasal-id-mcp) - Four Indonesian legal research Agent Skills backed by the official Pasal.id MCP server (`https://mcp.pasal.id/mcp`) for searching Indonesian legislation, verifying article citations, tracking amendments, and finding Constitutional Court (MK) decisions.
 
 ### Document Processing
 
