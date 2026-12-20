@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [EU E-Invoice & SEPA Treasury Skill](https://github.com/francis-lhj1994/eu-einvoice-skill) - Validates, auto-fixes, and generates European EN 16931 e-invoices (XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b, Peppol BIS 3.0), TypeCode 381 credit notes, DATEV EXTF / French FEC accounting exports, and ISO 20022 SEPA pain.001 & camt.053 bank reconciliations via a portable `SKILL.md`, CLI, and keyless 10-tool MCP server. *By [@francis-lhj1994](https://github.com/francis-lhj1994)*
 
 ### Document Processing
 
