@@ -297,6 +297,7 @@ We welcome contributions! Please read our [Contributing Guidelines](CONTRIBUTING
 - [Claude Community](https://community.anthropic.com) - Discuss skills with other users
 - [Skills Marketplace](https://claude.ai/marketplace) - Discover and share skills
 - [Notion Skills](https://www.notion.so/notiondevs/Notion-Skills-for-Claude-28da4445d27180c7af1df7d8615723d0) - Notion integration skills
+- [AI Cert Exams — Claude Certification Practice](https://aicertexams.com/claude-certified-architect) - Scenario-based practice exams and study blueprints for Anthropic Claude certification tracks
 
 ## License
 
