@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [CoreForge 10](https://github.com/HalMaor/coreforge10-claude) - Selective `SKILL.md` routing and 2-tool local `stdio` MCP coprocessor (`cf10-agent`) for on-device multi-core CPU SIMD and GPU batch extraction of PDFs, scanned OCR documents, Word/Excel files, large JSONL/CSV logs, saved HTML pages, and spatial distance joins across Claude Code, Codex, and Gemini CLI.
 
 ### Document Processing
 
