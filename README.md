@@ -167,6 +167,8 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Internal Comms](./internal-comms/) - Helps write internal communications including 3P updates, company newsletters, FAQs, status reports, and project updates using company-specific formats.
 - [Lead Research Assistant](./lead-research-assistant/) - Identifies and qualifies high-quality leads by analyzing your product, searching for target companies, and providing actionable outreach strategies.
 
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`): checks 16 AI crawlers in `robots.txt`, `/llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key, plus optional SupaSEO cloud GEO tools.
+
 ### Communication & Writing
 
 - [article-extractor](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/article-extractor) - Extract full article text and metadata from web pages.
