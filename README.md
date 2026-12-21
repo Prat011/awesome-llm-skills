@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [All Peril Maps (Hail & Wind Weather Maps)](https://github.com/HalMaor/allperilmaps-grok) - `SKILL.md` workflow and hosted Streamable HTTP MCP connector (`https://app.allhailmaps.com/mcp`) for 50-state U.S. 10-year hail (`0.75"+`), wind, and tornado Date-of-Loss verification, interactive storm-swath maps, and 2-page property claim PDFs.
 
 ### Document Processing
 
