@@ -120,6 +120,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
 
 ### Document Processing
+- [image-to-excel-ocr-audit](https://github.com/wumuzi918-del/ocrtabcheck/blob/main/SKILL.md) - Agent skill for auditing OCR-extracted spreadsheet tables from [Image to Excel](https://imagetoexcel.io/) (`Online OCR` & `Image to Text`).
 
 - [docx](https://github.com/anthropics/skills/tree/main/document-skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.
 - [pdf](https://github.com/anthropics/skills/tree/main/document-skills/pdf) - Extract text, tables, metadata, merge & annotate PDFs.
