@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [ChargebackDesk Stripe Dispute Skills](https://github.com/dheerajitbhu/chargebackdesk-plugin) - 3 skills (`check-disputes`, `gather-dispute-evidence`, `respond-to-dispute`) with hosted remote MCP server (`https://app.thechargebackdesk.com/mcp`) for Stripe chargeback and dispute responses.
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
