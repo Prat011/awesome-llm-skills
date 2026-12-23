@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- **[A1 Lane Social Publishing Skills](https://github.com/a1lane/a1lane-mcp/tree/main/skills)** - Seven installable workflow skills paired with A1 Lane's official hosted Streamable HTTP MCP server (`https://a1lane.ai/mcp/v1`) for scheduling, approvals, and post-publish delivery receipts across 12 social platforms, plus 6 community connectors ([docs](https://docs.a1lane.ai/mcp/overview)).
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
