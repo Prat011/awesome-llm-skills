@@ -126,6 +126,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [pptx](https://github.com/anthropics/skills/tree/main/document-skills/pptx) - Read, generate, and adjust slides, layouts, templates.
 - [xlsx](https://github.com/anthropics/skills/tree/main/document-skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [Markdown to EPUB Converter](https://github.com/smerchek/claude-epub-skill) - Converts markdown documents and chat summaries into professional EPUB ebook files. *By [@smerchek](https://github.com/smerchek)*
+- [NeuLume OCR](https://github.com/neulume/neulume-ocr-mcp) - Extracts burned-in subtitles from videos to SRT/WebVTT with timestamp search, and runs batch OCR on up to 1,000 images with JSONL/XLSX export, via a local stdio MCP server and 7 Agent Skills.
 
 ### Development & Code Tools
 
