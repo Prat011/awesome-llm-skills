@@ -185,6 +185,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Theme Factory](./theme-factory/) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [Video Downloader](./video-downloader/) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
+- [neougc-agent-skills](https://github.com/neougc/agent-skills) - Open-source MIT skills (`clone-video-ad`, `price-check`, `ad-formula-finder`) & remote MCP (`https://neougc.com/mcp`) for quoting live USD costs across 15 native-audio video models and producing 9:16 UGC video ads.
 
 ### Productivity & Organization
 
