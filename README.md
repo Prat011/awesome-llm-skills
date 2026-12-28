@@ -113,6 +113,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Skills with MCP
 
+- [99plug-finops-audit](https://github.com/Vishal52525/99plug-finops-cli) - Zero-dependency MIT FinOps CLI, portable Agent Skill (`SKILL.md`), GitHub Action, and zero-auth Remote MCP server ([99plug.com/mcp](https://99plug.com/mcp)) for auditing repository SaaS lock-in, modeling 3-year self-hosted open-source TCO savings, scoring Timed-Restore RTO readiness, and checking live GEO/security headers across Claude Code, Codex, and Gemini CLI. *By [@Vishal52525](https://github.com/Vishal52525)*
 - [Notion Knowledge Capture](./notion-knowledge-capture/) - Converts chats and decisions into structured Notion pages and database entries with proper linking.
 - [Notion Meeting Intelligence](./notion-meeting-intelligence/) - Preps meetings from Notion context and creates internal pre-reads plus external agendas.
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
