@@ -151,6 +151,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - Creates isolated git worktrees with smart directory selection and safety verification.
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
 - [CCHub](https://github.com/Moresl/cchub) - A desktop control panel for the Claude Code / Codex / Gemini CLI ecosystem. Manage MCP servers, config profiles, agent skills, CLAUDE.md, hooks, and workflow templates from a single Tauri app (Windows / macOS / Linux).
+- [swarm-it](https://github.com/B1lli/swarm-it) - Pure Python 3.9+ stdlib Agent Skill and CLI for scheduling parallel tasks across Gemini CLI, Codex CLI, and Claude Code with write-scope conflict checks, CPU/RAM/disk guardrails, 0.8x backoff, and 50m prompt-cache pacing. MIT licensed, zero third-party dependencies.
 
 ### Data & Analysis
 
