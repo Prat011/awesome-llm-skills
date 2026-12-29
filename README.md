@@ -119,6 +119,8 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
 
+- [outprinted](https://github.com/outprinted/outprinted) - Local-first parametric CAD desktop app, skill, and MCP server for 3D printing (Claude Code, Codex, Antigravity, Cursor, opencode): writes editable `build123d` Python with C++ printability checks, local MuJoCo physics & FEA (beta), phone QR caliper sheets, and embedded OrcaSlicer.
+
 ### Document Processing
 
 - [docx](https://github.com/anthropics/skills/tree/main/document-skills/docx) - Create, edit, analyze Word docs with tracked changes, comments, formatting.
