@@ -151,12 +151,15 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - Creates isolated git worktrees with smart directory selection and safety verification.
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
 - [CCHub](https://github.com/Moresl/cchub) - A desktop control panel for the Claude Code / Codex / Gemini CLI ecosystem. Manage MCP servers, config profiles, agent skills, CLAUDE.md, hooks, and workflow templates from a single Tauri app (Windows / macOS / Linux).
+- [llm-json-healer](https://github.com/aw3703/batchin-public/tree/main/skills/llm-json-healer) - Zero-token deterministic repair for truncated or malformed LLM JSON tool calls (TypeScript & Python, Apache-2.0).
+- [zdr-secret-guard](https://github.com/aw3703/batchin-public/tree/main/skills/zdr-secret-guard) - Zero-dependency local PII/secret scanner & redactor plus RFC-0002 hedged TTFT stream racing (Apache-2.0).
 
 ### Data & Analysis
 
 - [CSV Data Summarizer](https://github.com/coffeefuelbump/csv-data-summarizer-claude-skill) - Automatically analyzes CSV files and generates comprehensive insights with visualizations without requiring user prompts. *By [@coffeefuelbump](https://github.com/coffeefuelbump)*
 - [postgres](https://github.com/sanjay3290/ai-skills/tree/main/skills/postgres) - Execute safe read-only SQL queries against PostgreSQL databases with multi-connection support and defense-in-depth security. *By [@sanjay3290](https://github.com/sanjay3290)*
 - [root-cause-tracing](https://github.com/obra/superpowers/tree/main/skills/root-cause-tracing) - Use when errors occur deep in execution and you need to trace back to find the original trigger.
+- [edgar-xray](https://github.com/aw3703/edgar-xray/tree/main/skills/edgar-xray) - Zero-dependency Python SEC EDGAR filing analyzer for US equity valuation, forensic accounting screens, and two-year 10-K/20-F footnote diffs (MIT).
 
 ### Business & Marketing
 
