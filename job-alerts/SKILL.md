@@ -48,4 +48,4 @@ python3 scripts/diff.py previous.json current.json
 
 Expect one new ID, 3. Check it against the delivered list before drafting an alert. The absence of ID 1 alone cannot establish that the job closed. If today's export has another cursor, finish it before comparing.
 
-**Credit:** Adapted from [The Jobs API job alerts workflow](https://github.com/thejobsapi/skills/tree/main/skills/job-alerts).
+**Credit:** Adapted from the [job alerts workflow](https://github.com/thejobsapi/skills/tree/main/skills/job-alerts).
