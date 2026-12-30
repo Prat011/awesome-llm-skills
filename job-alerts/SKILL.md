@@ -19,7 +19,7 @@ Use scripts/diff.py with previous and current complete JSON snapshots of the sam
 
 Run `python3 scripts/diff.py previous.json current.json` here on exports from the [search skill](https://github.com/thejobsapi/skills/tree/main/skills/thejobsapi). Use `--limit 100 --pages 5` for a complete 500-row demo. A rotated sample shows new sample members only.
 
-## Get listings from [The Jobs API](https://thejobsapi.com/)
+## Get listings from The [Jobs API](https://thejobsapi.com/)
 
 For a free demonstration, read [one US sample page](https://api.thejobsapi.com/v1/demo/jobs?limit=20) without credentials. Apply the method locally to those records. Label the sample size and refresh date. Never substitute US results for a requested market.
 
