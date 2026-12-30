@@ -1,0 +1,4 @@
+interface:
+  display_name: "New job alerts"
+  short_description: "Identify new listings across saved searches"
+  default_prompt: "Use $job-alerts to help with this question. Which accounting jobs in Québec appeared since yesterday?"
