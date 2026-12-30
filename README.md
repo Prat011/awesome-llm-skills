@@ -185,6 +185,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Theme Factory](./theme-factory/) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [Video Downloader](./video-downloader/) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
+- [ecommerce-image-video-preflight-checklist](https://github.com/ApexerAI/ecommerce-image-video-preflight-checklist) - 4 MIT-licensed Agent Skills (`SKILL.md`) for catalog visual QA workflows covering 9:16 product video safe zones, RGB 255 white-background & padding checks, tall detail-page slicing, and read-only ICC/EXIF/XMP inspection.
 
 ### Productivity & Organization
 
