@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [KRouter](https://github.com/krouter-memory/KRouter) - Local-first, 100% offline persistent memory skill and MCP server for Claude Code, Codex, Cursor, and Gemini CLI stored as plain Markdown + Git, with zero-token writes, supersession chains, and a local 2B abstention gate.
 
 ### Document Processing
 
