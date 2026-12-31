@@ -188,6 +188,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 
 ### Productivity & Organization
 
+- [Bilingual Subtitle Immersion Coach](./bilingual-subtitle-immersion-coach/) - Turns foreign video .srt/.vtt subtitles or bilingual transcripts into spoken idiom notes, ready-to-import Anki .tsv flashcards, and shadowing drills. Inspired by [Speci Studio](https://github.com/yuyaspeci/bilingual-subtitle-immersion-coach).
 - [File Organizer](./file-organizer/) - Intelligently organizes files and folders by understanding context, finding duplicates, and suggesting better organizational structures.
 - [Invoice Organizer](./invoice-organizer/) - Automatically organizes invoices and receipts for tax preparation by reading files, extracting information, and renaming consistently.
 - [Raffle Winner Picker](./raffle-winner-picker/) - Randomly selects winners from lists, spreadsheets, or Google Sheets for giveaways and contests with cryptographically secure randomness.
