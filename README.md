@@ -151,6 +151,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [using-git-worktrees](https://github.com/obra/superpowers/blob/main/skills/using-git-worktrees/) - Creates isolated git worktrees with smart directory selection and safety verification.
 - [Webapp Testing](./webapp-testing/) - Tests local web applications using Playwright for verifying frontend functionality, debugging UI behavior, and capturing screenshots.
 - [CCHub](https://github.com/Moresl/cchub) - A desktop control panel for the Claude Code / Codex / Gemini CLI ecosystem. Manage MCP servers, config profiles, agent skills, CLAUDE.md, hooks, and workflow templates from a single Tauri app (Windows / macOS / Linux).
+- [chinese-llm-coding-kit](https://github.com/liubinwork-ux/chinese-llm-coding-kit/tree/main/skills/chinese-llm-coding-kit) - Configures and benchmarks 16 Chinese LLMs (DeepSeek V4 Pro/Flash, Qwen4 Max, Kimi K3.1 Pro, GLM-5.4, MiniMax M4) with Flagship + Flash sub-agent routing across Claude Code, Codex CLI (`wire_api = "responses"`), Oh My Pi, OpenCode, Cursor, and Cline. Zero npm dependencies, MIT licensed. *By [@liubinwork-ux](https://github.com/liubinwork-ux)*
 
 ### Data & Analysis
 
