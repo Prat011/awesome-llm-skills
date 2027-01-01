@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [FreeKitHub](https://github.com/richardor/freekithub-skill) - Agent Skill plus a zero-dependency local stdio MCP server and a remote Streamable HTTP MCP endpoint (`https://freekithub.com/mcp`) that search and recommend 81 privacy-first browser tools in 19 languages, including a natural-language PDF workflow, and run 22 offline JSON, text, and translation helpers.
 
 ### Document Processing
 
