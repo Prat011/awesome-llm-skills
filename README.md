@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [publish-to-duomika](https://github.com/shijie617/duomika-mcp/tree/main/skills/publish-to-duomika) - Packages, safety-audits, publishes, and hot-patches single-file HTML5 games, interactive toys, and micro-apps to Duomika via Remote MCP or `npx duomika deploy`.
 
 ### Document Processing
 
