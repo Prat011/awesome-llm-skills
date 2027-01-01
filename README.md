@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [MarketScope Market Intel](https://github.com/WooodHead/marketscope-skill) - Researches 475k+ digital products across 52 stores, 31.6k SaaS pricing pages, 5.3M App Store apps, 2.57M Google Play apps, and 310k Chrome extensions with an Agent Skill, zero-dependency Python CLI, and remote MCP server.
 
 ### Document Processing
 
