@@ -185,6 +185,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Theme Factory](./theme-factory/) - Applies professional font and color themes to artifacts including slides, docs, reports, and HTML landing pages with 10 pre-set themes.
 - [Video Downloader](./video-downloader/) - Downloads videos from YouTube and other platforms for offline viewing, editing, or archival with support for various formats and quality options.
 - [youtube-transcript](https://github.com/michalparkola/tapestry-skills-for-claude-code/tree/main/youtube-transcript) - Fetch transcripts from YouTube videos and prepare summaries.
+- [Product Video Brief & Fidelity QC](https://github.com/salutekobe/ai-product-video-commercial-benchmark/tree/main/skills/product-video-brief-qc) - Vendor-neutral Agent Skill that audits product video briefs, flags packaging/logo/shade/jewellery distortion risks with non-compensatory MUST-FIX checks, builds 3-shot frame-by-frame acceptance checklists, and models DIY vs. outsourced cost tradeoffs. *By [@salutekobe](https://github.com/salutekobe)*
 
 ### Productivity & Organization
 
