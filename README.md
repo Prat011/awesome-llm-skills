@@ -118,6 +118,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [Notion Research Documentation](./notion-research-documentation/) - Searches Notion, synthesizes multiple pages, and writes cited research docs back to Notion.
 - [Notion Spec To Implementation](./notion-spec-to-implementation/) - Turns Notion specs into task plans with acceptance criteria and progress tracking.
 - [Taisly Agent Kit](https://github.com/taisly/agent) - Publishes approved short-form videos through Taisly with a reusable Agent Skill, Codex plugin, CLI, and remote MCP server.
+- [Artificial Persona](https://github.com/Artificial-Persona/artificial-persona-plugins) - Portable `AGENTS.md`, `SKILL.md` skills, drive files, memory, and isolated MCP tool connections shared across Claude Code, Codex, and Cursor (`https://mcp.artificialpersona.org/mcp`). MIT local edition: [artificial-persona-local](https://github.com/Artificial-Persona/artificial-persona-local).
 
 ### Document Processing
 
