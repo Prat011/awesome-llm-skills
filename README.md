@@ -126,6 +126,7 @@ LLM Skills are customizable workflows that teach LLM how to perform specific tas
 - [pptx](https://github.com/anthropics/skills/tree/main/document-skills/pptx) - Read, generate, and adjust slides, layouts, templates.
 - [xlsx](https://github.com/anthropics/skills/tree/main/document-skills/xlsx) - Spreadsheet manipulation: formulas, charts, data transformations.
 - [Markdown to EPUB Converter](https://github.com/smerchek/claude-epub-skill) - Converts markdown documents and chat summaries into professional EPUB ebook files. *By [@smerchek](https://github.com/smerchek)*
+- [deckc](https://github.com/longint2/deckc) - Pure-Rust Agent Skill (`skills/deckc/SKILL.md`) and sandboxed stdio MCP server that compiles Markdown/YAML into native editable `.pptx` with deterministic overflow/contrast linting, speaker notes, live preview, and `.pptx` to Markdown conversion. *By [@longint2](https://github.com/longint2)*
 
 ### Development & Code Tools
 
